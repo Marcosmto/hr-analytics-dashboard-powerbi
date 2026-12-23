@@ -26,5 +26,3 @@ This project transforms employee and human resources data into clear, interactiv
 3. If prompted, update the data source path to point to your local copy of `BaseFuncionarios.xlsx`.
 4. Refresh the data and hover over the charts to explore the interactive custom tooltip and visuals.
 ```[cite: 4]
-
-> **Dica:** Como a estrutura do seu `.pbix` mostra duas páginas — sendo uma delas o painel principal e a outra configurada com um fundo exclusivo para **Tooltip** (`Plano_de_Fundo_Tooltip`) — já destaquei isso no README! Esse recurso mostra domínio avançado de UI/UX no Power BI[cite: 4]. Se quiser, basta adicionar os KPIs específicos do seu painel (como *Headcount*, *Turnover*, *Absenteísmo*, *Folha Salarial*, etc.) na seção **Project Overview**.
